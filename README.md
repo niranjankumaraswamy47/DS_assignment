@@ -36,7 +36,7 @@
     "|------|-------------|\n",
     "| `analysis.ipynb` | Main analysis notebook |\n",
     "| `Nutrition__Physical_Activity__and_Obesity_-_Behavioral_Risk_Factor_Surveillance_System.csv` | Dataset |\n",
-    "| `programming for data science.pptx` | Final presentation slides |\n",
+    "| `programming_ds.pptx` | Final presentation slides |\n",
     "| `README.md` | Project documentation |\n",
     "\n",
     "---\n",
